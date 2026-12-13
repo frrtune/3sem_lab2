@@ -17,6 +17,10 @@ void AgeHistogram::AddAge(int age) {
     statistics->AddAge(age);
 }
 
+void AgeHistogram::AddPerson(const Person& person) {
+    AddAge(person.GetAge());
+}
+
 const GroupStatistics* AgeHistogram::GetStatistics(size_t index) const {
     if (index >= grouping_.GetGroupCount()) {
         throw std::out_of_range("Group index is out of range");
