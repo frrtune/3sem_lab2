@@ -1,3 +1,6 @@
 [submodule "containers"]
 	path = containers
 	url = https://github.com/frrtune/lab5
+[submodule "BST"]
+	path = BST
+	url = https://github.com/frrtune/3sem_lab1.git
