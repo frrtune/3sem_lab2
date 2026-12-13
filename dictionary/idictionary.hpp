@@ -14,5 +14,4 @@ public:
     virtual size_t GetCount() const = 0;
     virtual void Clear() = 0;
     virtual std::string GetName() const = 0;
-    virtual size_t GetHeight() const = 0;
 };
