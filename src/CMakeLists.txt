@@ -3,6 +3,7 @@ add_library(histogram STATIC
     group_statistics.cpp
     age_histogram.cpp
     person_generator.cpp
+    benchmark.cpp
 )
 
 target_include_directories(histogram PUBLIC
