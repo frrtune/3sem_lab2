@@ -9,7 +9,7 @@ PersonGenerator::PersonGenerator() : generator_(std::random_device{}()) {}
 
 time_t PersonGenerator::MakeBirthDate(int age) {
     time_t now = std::time(nullptr);
-    std::tm* current_ptr = std::localtime(&now);
+    std::tm* current_ptr = std::gmtime(&now);
     if (current_ptr == nullptr) {
         throw std::runtime_error("Cannot get current date");
     }
